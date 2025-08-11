@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "Type": "box",
+        "weight": 20,
+        "color": "#000000",
+        "Volume": 100000000,
+        "dimensions": {
+            "w": 1000,
+            "h": 1000,
+            "d": 1000
+        },
+        "tiltable": 1,
+        "stackable": 1,
+        "loadbearing": 400
+    },
+    {
+        "id": 2,
+        "Type": "box",
+        "weight": 20,
+        "color": "#0000FF",
+        "Volume": 100000000,
+        "dimensions": {
+            "w": 1000,
+            "h": 1000,
+            "d": 2000
+        },
+        "tiltable": 2,
+        "stackable": 4,
+        "loadbearing": 400
+    }
+]
